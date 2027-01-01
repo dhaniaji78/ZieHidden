@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZieHidden</string>
+    <string name="accessibility_service_description">Layanan otomatis ZieHidden untuk mengelola aplikasi jarang dipakai.</string>
+</resources>
